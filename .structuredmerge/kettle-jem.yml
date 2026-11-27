@@ -131,11 +131,6 @@ dependency_conflicts:
       modular: gemfiles/modular/rspec.gemfile
       action: remove_modular_gem
       reason: "The gemspec owns the RSpec formatter dependency; the modular Git revision is not required."
-    - gem: rubocop-lts
-      direct: shields-badge.gemspec
-      modular: gemfiles/modular/style.gemfile
-      action: remove_modular_gem
-      reason: "The gemspec RuboCop LTS range does not overlap this modular compatibility split."
     - gem: rubocop-packaging
       direct: shields-badge.gemspec
       modular: gemfiles/modular/style.gemfile
@@ -161,11 +156,6 @@ dependency_conflicts:
       modular: gemfiles/modular/documentation.gemfile
       action: keep_both
       reason: "The direct and documentation versions overlap; retain the documentation declaration."
-    - gem: yard-relative_markdown_links
-      direct: shields-badge.gemspec
-      modular: gemfiles/modular/shunted.gemfile
-      action: remove_modular_gem
-      reason: "The documentation declaration is authoritative; remove the duplicate shunted declaration."
 # This project's identifying emoji.
 # Used as the leading emoji in the README H1 heading and in the gemspec
 # summary and description. Every gem should have its own unique emoji.
