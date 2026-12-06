@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [1.0.2] - 2026-12-06
+
+- TAG: [v1.0.2][1.0.2t]
+- COVERAGE: 99.48% -- 379/381 lines in 24 files
+- BRANCH COVERAGE: 94.29% -- 33/35 branches in 24 files
+- 29.41% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 45 project files since the last release:
   - code and tests (1)
   - configuration (1)
@@ -48,17 +65,11 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [1.0.1] - 2026-11-18
 
@@ -171,7 +182,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - Badge: Downloads - `GemTotalDownloads`
 - Badge: Social - `GithubRepoStars`
 
-[Unreleased]: https://github.com/galtzo-floss/shields-badge/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/galtzo-floss/shields-badge/compare/v1.0.2...HEAD
+[1.0.2]: https://github.com/galtzo-floss/shields-badge/compare/v1.0.1...v1.0.2
+[1.0.2t]: https://github.com/galtzo-floss/shields-badge/releases/tag/v1.0.2
 [1.0.1]: https://github.com/galtzo-floss/shields-badge/compare/v1.0.0...v1.0.1
 [1.0.1t]: https://github.com/galtzo-floss/shields-badge/releases/tag/v1.0.1
 [1.0.0]: https://gitlab.com/galtzo-floss/shields-badge/-/compare/v1.0.0...v1.0.0
