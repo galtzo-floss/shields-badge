@@ -24,9 +24,11 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 18 project files since the last release:
-  - dependencies (17)
-  - other (1)
+- [kc] kettle-jem/template: updated 44 project files since the last release:
+  - dependencies (19)
+  - documentation (2)
+  - other (5)
+  - workflows (18)
 
 - kettle-jem-template-20261206-001 - The modular templating Gemfile now admits `tree_sitter_language_pack` 2.x
   (default requirements `"< 3", ">= 1.16.2"`, was `"~> 1.16", ">= 1.16.2"`), so bundles resolve the TSLP 2.0 alef-generated native binding; TSLP 2.0 requires Ruby >= 3.3, so older Rubies keep resolving 1.x.
